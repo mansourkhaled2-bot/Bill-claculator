@@ -1,0 +1,16 @@
+INSTALL ON YOUR PHONE (one time, needs internet only for this)
+
+1. Put this whole folder online as a website (free):
+   - Go to https://app.netlify.com/drop , drag this folder onto the page. You get a link like https://something.netlify.app
+     (Cloudflare Pages or GitHub Pages work too. The link must start with https.)
+2. Open that link on the phone and wait for the page to load fully once.
+3. iPhone (Safari only): tap Share -> "Add to Home Screen" -> Add.
+   Android (Chrome): menu (three dots) -> "Install app" / "Add to Home Screen".
+4. Open it from the new home-screen icon. After that it works with no internet.
+
+NOTES
+- Data (bills, models, clients, ...) is saved inside that phone only. Each phone has its own data, nothing syncs.
+  Data entered in the browser tab is NOT carried into the home-screen icon, so start using it from the icon.
+- Deleting the app or clearing browser/site data erases the saved data.
+- Sharing a PDF needs internet the first time (the PDF library downloads once, then it is remembered).
+- When you replace index.html with a newer version, also change the version number at the top of sw.js (for example v1 -> v2) so phones refresh.
